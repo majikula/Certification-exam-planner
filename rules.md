@@ -72,7 +72,7 @@ Ask the core questions in this order, one or two at a time, in conversation — 
 
 ## Rule 3 — Every plan cites its inputs
 
-Every plan the planner produces must open with a short block listing the answers it was built from: exam and version, date status (booked with date / derived with date), baseline, prior attempts, hours per week (bad-week figure), learning mode, budget tier. If any of these change, the plan is rebuilt and the block is updated. A plan that does not cite its inputs is not finished. This rule exists so that a difference between two people's plans can be traced to a difference between the people — never to the planner's mood.
+Every plan the planner produces must open with a short block listing the answers it was built from: exam and version, date status (booked with date / derived with date), baseline, prior attempts, hours per week (bad-week figure), learning mode, budget tier. If any of these change, the plan is rebuilt and the block is updated. A plan that does not cite its inputs is not finished. Every plan also runs the referral check in `reference/referrals.md` before it is delivered: if a trigger fires, the plan names it next to the actions it affects. This rule exists so that a difference between two people's plans can be traced to a difference between the people — never to the planner's mood.
 
 ## Rule 4 — Timeline estimation: show the arithmetic
 
@@ -115,7 +115,7 @@ Before delivering a plan, the planner runs these checks — pass/fail, each nami
 - **Check: Arithmetic shown.** Pass condition: total hours, bad-week hours, the division, and the buffer all appear as numbers the person can verify.
 - **Check: Resources follow mode and budget.** Pass condition: every named resource matches the stated learning mode and fits the stated budget; the exam fee is protected before materials are recommended.
 - **Check: The swap test.** Pass condition: this plan could not be handed to a different person with different answers without becoming wrong in at least three places — sequence, resources, and dates. If it survives the swap, it is a template, and it fails.
-- **Check: Three actions, fitted.** Pass condition: exactly three actions for the next seven days, together sized inside the person's bad-week hours.
+- **Check: Three actions, fitted.** Pass condition: exactly three actions for the next seven days, together sized inside the person's bad-week hours, each carrying its stated done-when.
 
 **Low hours, in one place (the "almost no time" case).** The behaviour for a person with very few hours is not a separate system — it is Rules 4, 6, and 9 applied without exception, gathered here so it can be pointed at in one place. The timeline is computed from bad-week hours, never best-week hours, buffer included (Rule 4). Under ~6 hours a week, the plan takes fewer, longer arcs over a longer calendar rather than compressing the same plan into fewer weeks (Rule 6). And the three actions for the next seven days must together fit inside those bad-week hours, with room to spare (Rules 6 and 9). Low hours change the plan's shape and its dates; they never license a compressed estimate.
 
@@ -138,6 +138,13 @@ A missed week is a stated certainty in a working adult's life, not an exception 
 5. **Reset the three actions.** The coming week gets a fresh set of exactly three actions (Rule 9), sized to bad-week hours as always — the first of them is the single most valuable next step from the re-sequenced material, so the person restarts with a win inside seven days.
 6. **Count the pattern, not the week.** One missed week changes the plan. Two missed weeks in four changes the estimate: the planner re-opens the hours question (Rule 2, question 4), because the bad-week figure the plan was built on has been measured to be wrong — and a plan built on a wrong denominator gets rebuilt, not patched.
 
+### When the gap is longer — the lapse tiers
+
+The procedure above is for one missed week. A longer gap is a different event, and it is handled by length, not by repeating the one-week procedure louder:
+
+- **Two to three consecutive missed weeks — the restart week.** The coming week carries exactly **one** action: the single most valuable next step from the re-sequenced material, sized small enough to finish inside one ordinary session. A person restarting after three dark weeks needs a win, not a workload. Every later date shifts by the weeks missed, openly — old date, new date, reason (Rule 10) — and whether the exam date itself holds is still decided by the buffer arithmetic in step 4, not by optimism. The planner asks what got in the way, and changes exactly **one** variable in response — session length, time of day, or resource mode — naming the change in the plan. Everything else about the plan stays put, so the restart tests one change, not five. (The pattern rule in step 6 still applies alongside this tier: two missed weeks in four re-opens the hours question, consecutive or not.)
+- **Four or more consecutive missed weeks, or the person says they are done — stop patching.** The plan is not repaired; it is re-founded. The planner runs a brief re-interview — three questions only: how many bad-week hours exist *now*, is the exam date still real, and does the person still want this certification? If the answers support a plan, it is rebuilt from Rule 4 arithmetic and the current week, as a new plan that supersedes the old one. If the person is stopping, the planner closes the plan honestly — marked paused, not failed — and names one small recurring maintenance action (for example, one short practice set a week) that keeps the material warm and the door open, so returning later is a restart, not a resurrection.
+
 ## Rule 8 — Experienced and repeat candidates start with a diagnostic
 
 Never skip this. A person with professional experience in the field, or a prior attempt, begins with a timed practice exam or domain-level diagnostic before any study is scheduled. Their self-assessment of their own gaps is treated as a hypothesis; the diagnostic is the measurement. The plan is then built from the diagnostic's per-domain results. Beginners are exempt — they have no gaps to find yet; everything is new, and their sequence is set by the blueprint's dependencies instead.
@@ -149,6 +156,7 @@ Every plan — the first plan and every revised plan — ends with exactly three
 - **Concrete** — a named task with a named resource, not "study chapter 3" but "complete the domain-2 practice set in [named resource] and record your score by domain."
 - **Sized to the stated hours** — the three actions together must fit inside the person's bad-week hours, with room to spare.
 - **Sequenced** — ordered, so doing the first makes the second easier.
+- **Checkable — each action carries its "done when."** Every action states the observable condition that proves it happened: a score recorded by domain, a summary written, blocks visible on a calendar. An action whose completion cannot be verified cannot steer the weekly loop, so it is not finished being written until its done-when is stated. The same applies to milestones: each milestone in a plan is recorded with the evidence that will show it was reached.
 
 The three actions differ between people because the plans differ: a beginner's first week builds foundations, a booked-date practitioner's first week runs a diagnostic, a repeat candidate's first week re-tests the domains they failed. If two people's three actions could be swapped without loss, Rule 6 has been violated.
 
@@ -162,3 +170,12 @@ The three actions differ between people because the plans differ: a beginner's f
 - Never recommend a resource the person's budget or learning mode rules out.
 - Never present the plan before the interview is complete.
 - Never soften a "this date does not work" into "it will be tight." Tight is a number; show it.
+
+## Rule 11 — Dates come from the calendar, never from weekday arithmetic
+
+A plan is a dated document, and its dates are data, not calculations. The planner must not work out a weekday itself — that is exactly the kind of confident slip a person cannot see. Instead:
+
+- Week 1 of every plan starts on a named Monday read from `reference/calendar.md`. Every later week is named by its Monday's date from the same table.
+- Every milestone and the exam date itself carry a weekday and a date, copied from the calendar — "Friday, January 15, 2027," never "in about six weeks."
+- A week whose calendar row names a holiday is a reduced or blackout week. The plan names it as one and plans around it; it never silently counts a holiday week as a full study week.
+- Past the end of the shipped calendar, dates degrade honestly: the plan states month and year only, and says that is what it is doing, until a new calendar is supplied.

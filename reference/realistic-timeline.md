@@ -15,6 +15,19 @@ Short version: a realistic timeline is a division sum, not a feeling. Total hour
 
 (For a typical mid-size exam, 4–7 domains. Scale up by half for an expert-level exam, down by a third for a small fundamentals exam — and say which you did.)
 
+### Where these numbers come from — the receipt
+
+These ranges are this planner's own working standards, not borrowed authority, and they are built by one sum so any person can check them: **per-domain cost × domain count**. For a mid-size exam of about five domains, the per-domain cost by baseline is:
+
+| Baseline | Hours per domain | × 5 domains |
+|---|---|---|
+| Practitioner, does this work daily now | 5–10 (gap repair plus scored practice) | 25–50 |
+| Practitioner, adjacent field or rusty | 12–24 (relearning, not just repair) | 60–120 |
+| Beginner who holds the underlying foundations | 20–36 (first systematic pass, quizzed) | 100–180 |
+| True beginner, starting from zero | 36–60 (the foundations layer the blueprint assumes but does not test, plus the domains) | 180–300 |
+
+The table above is this sum, rounded. Two rules keep it honest in use. First, **a better number replaces the standard**: where a course syllabus states its own hours, or the person's measured pace from the diagnostic and the weekly loop is known, that number is used instead — and the plan says which number it used and where it came from. Second, the standard is a starting range, never a verdict: the diagnostic (rules.md, Rule 8) narrows it for the person in front of the planner, and the narrowed figure is the one the timeline arithmetic runs on.
+
 2. **Bad-week hours per week** — the hours that survive a work crunch. Never best-week hours.
 3. **Buffer** — at least one week in six given to life: on-call, illness, crunch. More if the schedule is volatile.
 

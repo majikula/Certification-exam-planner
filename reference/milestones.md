@@ -1,6 +1,6 @@
 # Reference — The usual milestones
 
-Every plan for a first certification passes the same six milestones, in this order — but at different weeks for different people, because the timeline arithmetic differs. A milestone is a measurement, not a date: the plan reaches it when the evidence says so.
+Every plan for a first certification passes the same six milestones, in this order — but at different weeks for different people, because the timeline arithmetic differs. A milestone is a measurement, not a date: the plan reaches it when the evidence says so. In the plan document, each milestone is recorded twice over — with its planned date, read from `reference/calendar.md` (the Monday of its week, or the Friday for an exam-week milestone), and with its **done when**: the evidence that will show it was reached. The date is the appointment; the done-when is the proof. A milestone is never reported reached because its date arrived.
 
 1. **Inputs on paper.** The interview is done; the plan's input block exists (exam, date status, baseline, hours, mode, budget). Nothing before this counts as planning.
 2. **Starting point measured.** Practitioners and repeat candidates: a timed, domain-scored diagnostic. Beginners: the foundations list written out, so "zero" is a defined place, not a mood.

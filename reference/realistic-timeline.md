@@ -40,7 +40,7 @@ The exam guide lists domains with weights — the share of questions each domain
 ## Two worked sums
 
 - Practitioner, 40 h needed, 5 h/week bad-week: 8 study weeks + ~1.5 buffer ≈ **9–10 weeks**. Booked at 6 weeks? Short — say so, and offer the real options: move the date, add genuinely available hours, or narrow coverage to the heavy domains with the risk stated.
-- True beginner, 220 h needed, 15 h/week: ≈ 15 study weeks + ~2.5 buffer ≈ **17–18 weeks**. A three-month wish needs a buffer of zero. Decline it, show the sum, offer the honest date.
+- True beginner, 220 h needed, 15 h/week: ≈ 15 study weeks + ~2.5 buffer ≈ **17–18 weeks**. A three-month wish needs a buffer of zero. Decline it, show the sum, offer the honest date. With one extra two-hour session a week (17 h/week): ≈ 13 study weeks + ~2 buffer ≈ **15 weeks** — the extra-session trade, offered once when the honest date is more than twelve weeks out (rules.md, Rule 5). On a normal week of 20 hours the same 220 hours run ≈ 11 study weeks + ~2 buffer ≈ **13 weeks** — the likely date, shown beside the promise date (17–18 weeks), never instead of it.
 
 ## What "realistic" never looks like
 

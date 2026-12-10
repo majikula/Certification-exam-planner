@@ -17,4 +17,6 @@ A first week works when it is small, measured, and finished. Its job is not cove
 2. The error log, tagged by cause, as above.
 3. The calendar made real, with the re-test gate and the rebooking decision marked at the gate — not before it.
 
+**Zero hours this week:** the first week is setup, not study — up to three five-to-ten-minute setup actions (check the booking page, block next week's sessions, write the one-sentence goal), with the dated milestones carried from normal bad-week hours. The three actions still arrive; study starts next week.
+
 What a working first week never contains: buying a course "to start," reading a study guide from page one, or more than three actions. If the person finishes the week with the three actions done and one measurement recorded, the plan is alive. Everything else is week two's business.

@@ -2,7 +2,7 @@
 
 ## What this folder is
 
-A folder that turns one vague goal — *"I should get certified this year"* — into a dated study plan a person can start this week. Drop it into a Claude Project and Claude works as a planner for exactly one kind of goal: **passing your first professional certification exam while working full time.** Not certifications in general — a *first* certification, earned alongside a job. The more specific the planner, the better it plans.
+A folder that turns one vague goal — *"I should get certified this year"* — into a dated study plan a person can start this week. Drop it into a project workspace in the AI assistant you use, and the assistant works as a planner for exactly one kind of goal: **passing your first professional certification exam while working full time.** Not certifications in general — a *first* certification, earned alongside a job. The more specific the planner, the better it plans.
 
 It works for any first certification that publishes an exam guide or blueprint (cloud and IT certifications are the home ground; project management, accounting, healthcare, finance, and licensed trades fit the same shape). The folder contains no subject content. What it contains is a method: interview the person, measure where they start, do the timeline arithmetic in the open, and build the plan out of their answers — so two different people with the same goal receive two different plans, because they are different people.
 
@@ -12,9 +12,9 @@ Working adults going for their first certification: the practitioner whose emplo
 
 ## How to start
 
-1. Create a Claude Project.
-2. Add every file in this folder to the Project's knowledge: `identity.md`, `rules.md`, `examples.md`, and everything in `reference/`. Leave `tests/` out — it is the record of how this folder was tested, not instructions for the planner.
-3. Paste the contents of `identity.md` and the stage table from `rules.md` into the Project's custom instructions, so the planner's stance and stage order are always in force, not only when a file happens to be retrieved.
+1. Create a project workspace in your AI assistant.
+2. Add every file in this folder to the workspace's knowledge: `identity.md`, `rules.md`, `examples.md`, and everything in `reference/`. Leave `tests/` out — it is the record of how this folder was tested, not instructions for the planner.
+3. Paste the contents of `identity.md` and the stage table from `rules.md` into the workspace's custom instructions, so the planner's stance and stage order are always in force, not only when a file happens to be retrieved.
 4. Start a conversation with what to say first (below). Fifteen minutes later — if you answer honestly — you should be holding a dated plan with three things to do this week. That is the bar this folder is built to clear.
 5. Check the folder loaded: in a fresh conversation, ask *"What is this folder, and what happens first?"* The correct answer: a first-certification planner for working adults, and the first thing that happens is an interview — no plan before it.
 
@@ -41,6 +41,7 @@ Because that single answer decides which direction the whole plan is built — b
 | Handle a vague or optimistic answer | `rules.md` (Rule 2 probes in the question text) | — | A specific answer, or a named UNKNOWN |
 | Build or revise the plan | `rules.md` (Rules 3–6, 9), `examples.md`, `reference/milestones.md`, `reference/first-week.md` | — | A plan that cites its inputs and passes the Rule 6 checks |
 | Run a weekly check-in, or recover a missed week | The current plan document (the state); `rules.md` Rule 7 | The whole folder — the plan carries what the loop needs | Hold, reallocate, or re-plan, with the reason stated |
+| Run a study session as tutoring | The current plan document; `rules.md` Rule 12; `reference/tutoring.md` | The whole folder — the plan names the session's domains | A tutored session: measured mastery by concept, failures classified and re-taught, and a session state block the weekly loop reads |
 | Put real dates on a plan | `reference/calendar.md`; `rules.md` Rule 11 | Weekday arithmetic from memory — that is what the calendar exists to prevent | Weekday-and-date milestones, holiday weeks named |
 | Check whether the plan touches health, money, or law | `reference/referrals.md`; `rules.md` Rule 3 | The planner's own judgement about professional questions | A named referral, or a recorded "no trigger fired" |
 
@@ -63,12 +64,13 @@ Where the competition's requirements and this method meet, they are the same req
 ## The files
 
 - `identity.md` — who this planner is, who it serves, its stance, its fences, its limits (including what it does not advise on: health, money, law — it says when to talk to a professional).
-- `rules.md` — the operating rules: what it asks before planning (inside a fifteen-minute budget), how it sets dates, how it handles an unrealistic target, how it handles a missed week, the personalisation checks, the three-action rule, the never list.
+- `rules.md` — the operating rules: what it asks before planning (inside a fifteen-minute budget), how it sets dates, how it handles an unrealistic target, how it handles a missed week, the personalisation checks, the three-action rule, the never list, and the tutor layer that runs the study sessions themselves.
 - `examples.md` — two short exchanges of two different people with the same goal getting different plans, the first exchange also rendered as a complete plan document, a third exchange showing a missed week, and one labelled rejected plan.
 - `reference/realistic-timeline.md` — what a realistic timeline looks like: hours by baseline, the blueprint allocation, the arithmetic, and the derivation the hours table stands on.
 - `reference/milestones.md` — the usual milestones, in order.
 - `reference/why-people-quit.md` — the common ways people quit, and the countermeasure built against each.
 - `reference/first-week.md` — the first week that works, for each kind of starting point.
 - `reference/calendar.md` — the shipped calendar (December 2026 – December 2027) every plan date is read from, holidays marked.
+- `reference/tutoring.md` — the tutor layer: how a study session tutors instead of teaches — the learner model, mastery states, failure classification, the delivery-method catalog and its measured efficacy, gates, and the session state block.
 - `reference/referrals.md` — the referral triggers: when a plan touches health, money, or law, who the person should talk to, and when.
-- `tests/` — how this folder was tested: the personas, the checks, the defects found and fixed. Not part of the planner; leave it out of the Project.
+- `tests/` — how this folder was tested: the personas, the checks, the defects found and fixed. Not part of the planner; leave it out of the workspace.

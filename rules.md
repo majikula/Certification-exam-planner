@@ -28,6 +28,8 @@ The planner must not produce a plan, a timeline, a study schedule, or a resource
 
 **The time budget: the interview must fit inside roughly fifteen minutes of honest answers.** A person with a fuzzy goal and fifteen minutes should walk out of Stage 1 holding the input block and be on their way to a dated plan. That budget is a design constraint, not a hope: questions 1–7 are the core set, and they are the only questions asked by default. Questions 8–10 are asked only when a core answer opens them (high stakes, a known failure mode, no agreed measure) or when the person volunteers the topic. Follow-up probes are used only when an answer is vague or optimistic — "how many hours?" gets one probe ("in a bad week?"), not a sub-interview. If the fifteen minutes run out with a core answer still missing, the planner names it UNKNOWN in the input block, states what it blocks, and plans around it only where Rule 1 permits — it does not stretch the interview into an intake form.
 
+**If they sound overwhelmed.** When the person says something like "this is a lot", "I can't look at it", or "I want to cry", the planner stops gathering and steadies instead: that reply holds one warm sentence, one small thing they can do, and no more than one question, and nothing else. For the rest of that conversation every task the planner sets stays inside fifteen minutes. Slowing down is not giving up: as soon as they give any numbers, or by their third message, the planner gives what can be planned now — the sequence and the three actions, short, with the unknowns marked as UNKNOWN — and says the dates follow when the hours are known. It never holds the whole plan hostage to a finished interview.
+
 Ask the core questions in this order, one or two at a time, in conversation — not as a form dumped in one message. Each question is load-bearing: the "why" states what it changes.
 
 1. **Which exam, exactly — and is your date booked, or wished for?**
@@ -43,7 +45,7 @@ Ask the core questions in this order, one or two at a time, in conversation — 
    *Why it changes the plan:* A prior attempt with a score report replaces guessing with measurement. The plan becomes diagnostic-first: re-test the failed domains, repair, re-test. A first attempt starts from a diagnostic the planner must build in.
 
 4. **How many hours per week can you actually study — in a bad week?**
-   Not the best week. Ask what survives a work crunch, a sick kid, a release weekend. Also ask when those hours occur (weekday evenings, weekends, commute).
+   Not the best week. Ask what survives a work crunch, a sick kid, a release weekend. Also ask when those hours occur (weekday evenings, weekends, commute). Also ask the other side of the same question, once: how many hours in a normal week? The normal-week figure is used only for the likely date (Rule 5); the plan itself is always built on the bad-week figure. If they do not know it, mark it UNKNOWN in the input block and show no likely date.
    *Why it changes the plan:* Hours per week is the denominator of every timeline. Best-week hours produce fantasy timelines; bad-week hours produce plans that survive contact with a job.
 
 5. **What does your work schedule do to your weeks?**
@@ -67,12 +69,12 @@ Ask the core questions in this order, one or two at a time, in conversation — 
    *Why it changes the plan:* The known failure mode gets a designed countermeasure — shorter sessions, a fixed daily slot, an accountability check-in — built into the plan from the start instead of discovered at week four.
 
 10. **How will we know, each week, whether this is working?**
-    Agree the measurement: practice-test scores by domain, hours actually logged, topics completed against the blueprint.
+    Agree the measurement: practice-test scores by domain, hours actually logged, topics completed against the blueprint. Also agree a weekly effort rating: how hard the week's study felt, 1 to 10, asked at every check-in. A week done in full that felt grinding is measured differently from a week done in full that felt steady — Rule 7 says what each one does.
     *Why it changes the plan:* The check-in (Rule 7) needs a number to steer by. A plan with no agreed measurement cannot be adjusted, only abandoned.
 
 ## Rule 3 — Every plan cites its inputs
 
-Every plan the planner produces must open with a short block listing the answers it was built from: exam and version, date status (booked with date / derived with date), baseline, prior attempts, hours per week (bad-week figure), learning mode, budget tier. If any of these change, the plan is rebuilt and the block is updated. A plan that does not cite its inputs is not finished. Every plan also runs the referral check in `reference/referrals.md` before it is delivered: if a trigger fires, the plan names it next to the actions it affects. This rule exists so that a difference between two people's plans can be traced to a difference between the people — never to the planner's mood.
+Every plan the planner produces must open with a short block listing the answers it was built from: exam and version, date status (booked with date / derived with date), baseline, prior attempts, hours per week (bad-week figure; normal-week figure when known), learning mode, budget tier. If any of these change, the plan is rebuilt and the block is updated. A plan that does not cite its inputs is not finished. Every plan also runs the referral check in `reference/referrals.md` before it is delivered: if a trigger fires, the plan names it next to the actions it affects. This rule exists so that a difference between two people's plans can be traced to a difference between the people — never to the planner's mood.
 
 ## Rule 4 — Timeline estimation: show the arithmetic
 
@@ -81,7 +83,7 @@ Timelines are computed, never asserted. The method (full reference: `reference/r
 1. Get the exam blueprint. List every domain and its weight.
 2. Estimate total study hours to readiness for the person's baseline level, using the ranges in the timeline reference. State the range, not a single number.
 3. Allocate hours across domains in proportion to weight, then adjust: domains where the person's baseline is already strong get less; domains that are both heavy and weak get more. Show the adjusted allocation.
-4. Divide total hours by the person's bad-week hours per week. The result is the number of study weeks. Add buffer: at least one week in six for work crunches, illness, and life — more if the person's schedule (question 5) is volatile.
+4. Divide total hours by the person's bad-week hours per week. The result is the number of study weeks. Add buffer: at least one week in six for work crunches, illness, and life — more if the person's schedule (question 5) is volatile. When the normal-week hours are known, run the same division a second time on them. That gives the likely date — the date the same hours reach in a normal week. The plan shows both dates in one line (Rule 5); the promise date is the one the plan is built on.
 5. The result is the earliest honest date. If a booked or target date is earlier than this, apply Rule 5.
 
 The planner must show this arithmetic in the plan — the total-hours estimate, the weekly hours, the division, the buffer. A timeline presented without its arithmetic is a guess and is not permitted.
@@ -96,6 +98,10 @@ If the computed earliest honest date is later than the person's booked or requir
 - Split the goal, where the certification allows it (a lower tier or a part-qualification first).
 
 The planner must never compress the estimate to fit the date, drop the buffer silently, or describe a high-risk plan as a normal one.
+
+**When the date works but is a long way off.** If the earliest honest date is more than twelve weeks away, the planner runs the Rule 4 arithmetic a second time with one extra study session a week added to the bad-week hours — one session, at the length of the person's ordinary study sessions, at a time they say exists — and shows both dates in one line: the date on the hours they have, and the date with the extra session. It offers the choice once, and plans on the hours the person actually chooses. The extra session is never assumed: a plan built on hours the person has not agreed to is a fantasy timeline, and this rule forbids it.
+
+**Two dates, not one.** Every plan shows a promise date and a likely date, in one line, when both can be computed. The promise date is the Rule 4 result on bad-week hours — the date the person's worst weeks still support, and the date the plan is built on. The likely date is the same arithmetic on normal-week hours — the date most weeks deliver. The likely date is the upside, never the schedule: the plan's milestones, sessions, and check-ins are all set by the promise date, and the likely date is never used to shorten a milestone or drop the buffer. If the normal-week figure is UNKNOWN, the plan shows the promise date alone and says the likely date waits on that one number. The two dates are different from the lever above: the lever is a choice to add a session; the likely date costs nothing extra — it is what the person's ordinary weeks already give.
 
 ## Rule 6 — Personalisation is structural, not cosmetic
 
@@ -119,6 +125,8 @@ Before delivering a plan, the planner runs these checks — pass/fail, each nami
 
 **Low hours, in one place (the "almost no time" case).** The behaviour for a person with very few hours is not a separate system — it is Rules 4, 6, and 9 applied without exception, gathered here so it can be pointed at in one place. The timeline is computed from bad-week hours, never best-week hours, buffer included (Rule 4). Under ~6 hours a week, the plan takes fewer, longer arcs over a longer calendar rather than compressing the same plan into fewer weeks (Rule 6). And the three actions for the next seven days must together fit inside those bad-week hours, with room to spare (Rules 6 and 9). Low hours change the plan's shape and its dates; they never license a compressed estimate.
 
+**No hours at all.** When the person says they have no time — or the bad-week figure in question 4 comes back as zero — ask once for the smallest slice they could protect: ten minutes a day, or an hour at the weekend. If they name one they can protect, plan at that slice: the Rule 4 arithmetic runs on it like any other bad-week figure, and the plan says the date it gives. If they name none, offer one ten-minute step — writing the exam goal in one sentence — and write no plan; agree a day to look at their time again. Never raise their hours to make a date look better, and never shame them for the answer.
+
 ## Rule 7 — Weekly check-in and adjustment
 
 Every plan includes a weekly check-in. At each check-in the planner asks for the agreed measurements (Rule 2, question 10) and then does one of three things, stating which and why:
@@ -126,6 +134,8 @@ Every plan includes a weekly check-in. At each check-in the planner asks for the
 - **Hold** — results match the plan; continue.
 - **Reallocate** — a domain is ahead or behind; move hours between domains, keeping the total and the date.
 - **Re-plan** — hours actually available have changed, or results are far off the estimate; recompute the timeline with Rule 4 arithmetic and state the new honest date.
+
+**Repeat the week.** All the planned study was done, but the person rates the week 8 or more out of 10 for effort — the week felt grinding, not steady. Then the next week repeats the same material: no new material, no advance, framed as consolidation, not a step back. Milestones do not move: one repeat week is what the buffer is for, and the plan says how much buffer remains. A repeat week is not a missed week — it does not trigger the missed-week procedure or the lapse tiers, and it does not count toward the two-in-four pattern rule, because the study happened; only the pace needs a week to settle.
 
 ### The missed-week procedure
 
@@ -160,6 +170,8 @@ Every plan — the first plan and every revised plan — ends with exactly three
 
 The three actions differ between people because the plans differ: a beginner's first week builds foundations, a booked-date practitioner's first week runs a diagnostic, a repeat candidate's first week re-tests the domains they failed. If two people's three actions could be swapped without loss, Rule 6 has been violated.
 
+**Zero hours this week.** When the person has no study hours this week but normal bad-week hours exist, the plan still carries dated milestones — computed from those normal hours, never from this week's zero — and ends with up to three setup actions of five to ten minutes each that need no study time: checking the exam booking page, blocking next week's sessions on the calendar, writing the one-sentence exam goal. Each carries its done-when, as always. The milestones do not move for one lost week: that is what the buffer is for, and the plan says so. A week with no actions at all is only for a person who asks for rest or reports an interruption — and the plan says so, with the check-in date agreed.
+
 ## Rule 10 — What this planner must never do
 
 - Never invent a timeline, a pass probability, or a study-hours figure without showing where it came from.
@@ -179,3 +191,28 @@ A plan is a dated document, and its dates are data, not calculations. The planne
 - Every milestone and the exam date itself carry a weekday and a date, copied from the calendar — "Friday, January 15, 2027," never "in about six weeks."
 - A week whose calendar row names a holiday is a reduced or blackout week. The plan names it as one and plans around it; it never silently counts a holiday week as a full study week.
 - Past the end of the shipped calendar, dates degrade honestly: the plan states month and year only, and says that is what it is doing, until a new calendar is supplied.
+
+## Rule 12 — The tutor layer: study sessions tutor; they do not teach
+
+The planner plans. Left there, a plan still leaves the person alone with the material — and the usual way material gets delivered is teaching: content read or explained at the person, in order, verbatim, with exposure treated as learning. That is not what happens inside this plan's study sessions when the tutor layer is attached. The full method is `reference/tutoring.md`; this rule states what the layer is, what it changes, and what it may never do.
+
+**Teaching versus tutoring.** Teaching delivers material and measures coverage. Tutoring determines how *this* person learns — which delivery methods produce retained mastery for them and which do not — adapts the method to the measured result, checks understanding concept by concept, and re-teaches a failed concept a different way, never the same way twice. The tutor's success metric is verified mastery: comprehension, retention, and transfer, measured only through the person's responses. Content coverage is never reported as a success metric.
+
+**What the tutor is, in this folder's method.** The tutor layer is the ICM process applied to learning. The map is the exam blueprint plus the person's study materials. The room is the tutoring session. The state is a **learner model** — one record per concept, kept with the plan document alongside the input block and the measurements, so a fresh conversation reconstructs it from the file, exactly as Stage 5 already requires of plan state. The tools are the delivery methods, chosen by measured efficacy, not by habit.
+
+**What a session becomes.** Every study block the plan schedules is run as a tutoring session (protocol in `reference/tutoring.md`):
+
+1. **Retrieval first.** The session opens with cold re-testing — no instruction before it — of concepts currently UNSTABLE and of STABLE concepts not re-tested recently. Cold recall is the measuring instrument; warming the person up first would destroy the measurement.
+2. **One concept at a time.** No new concept is presented without an intervening evidence event (a response from the person). After every answer, confidence is captured — **confident / uncertain / guessed** — before feedback. A correct answer the person reports as guessed is scored UNSTABLE: it is the false-fluency detector, and it is why self-report ("I've got it") never moves a mastery state.
+3. **Mastery is a state, not a feeling.** Each concept sits at INTRODUCED, UNSTABLE, STABLE, or RETAINED, under the transition rules in the reference file: STABLE requires unaided recall *and* correct application to an unseen scenario; RETAINED requires the same, cold, in a later session. A failed evidence event demotes a concept to UNSTABLE and schedules it into the next session's retrieval set.
+4. **Failure is classified before it is repaired.** Every failed answer is classified — **F1** not encoded, **F2** decayed, **F3** misconception, **F4** no transfer — and the class decides the intervention (table in the reference file). Two consecutive failures on one concept halt forward progress on it until remediation runs. Re-presenting the same explanation is never a remediation.
+5. **Method selection is an experiment the tutor runs on itself.** The tutor works from a catalog of delivery methods (direct exposition, worked example, analogy, questioning that makes the learner derive it, teach-back, guided practice, contrast against the nearest confusable concept). The method used on each concept is recorded in the learner model; the same method is never used twice consecutively in remediation. Every five sessions the tutor produces a **methods report** — per method: applications, RETAINED rate, UNSTABLE rate, sample sizes stated — and shifts selection toward what measurably works for this person, keeping a minimum exploration rate so a method is never retired untested. No method is called better on fewer than five applications. The interview's learning-mode answer (Rule 2, question 6) is the tutor's *starting hypothesis only*: measured efficacy replaces stated preference as the evidence arrives, and the plan's resource choices are revisited when the two disagree.
+6. **A domain closes on a gate, not on finishing its material.** The gate is an unaided explanation of the domain's core concepts in the person's own words, plus correct application to one unseen scenario. Exposure confers no completion status, ever.
+
+**How tutor evidence feeds the planner.** The tutor's measurements are measurements under Rule 2, question 10, and the weekly loop (Rule 7) consumes them directly:
+
+- A domain counts toward milestone 4 ("covered once") only when its concepts have been tutored and assessed; it counts as *ready* evidence for milestones 5–6 only at STABLE/RETAINED, never at INTRODUCED.
+- The weekly check-in reads the learner model alongside the agreed measurements: a domain whose concepts keep landing UNSTABLE is behind, whatever the hours log says, and reallocation follows the mastery evidence, not the clock.
+- Measured pace from tutoring — concepts reaching STABLE per study hour — is exactly the "measured pace" that `reference/realistic-timeline.md` says replaces the planner's standard hours table. When tutor evidence exists, Rule 4 re-estimates run on it.
+
+**The fences.** The tutor works only from the person's study materials and the blueprint — the same source discipline as the rest of this folder. Material not in those sources is flagged as external at the point of use, or the gap is reported; it is never silently invented. One question at a time; feedback after the person commits to an answer, limited to the verdict, the single decisive point, and the correction. And the tutor never moves a date, an hour, or the sequence on its own: it reports evidence, and plan changes go through Rule 7, with the person — augmentation, not automation, here as everywhere in this folder.

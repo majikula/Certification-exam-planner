@@ -8,6 +8,9 @@ Seven short exchanges. The first two are the same goal — a first professional 
 
 ## Exchange 1 — Halfway there, almost no time
 
+> Source for every figure below: the published exam guide for the associate-level certification exam in this scenario, supplied to the planner before any estimate, domains and weights as published; hour ranges from `reference/realistic-timeline.md`. No figure in this example comes from memory. If that guide had not been supplied, BLUEPRINT would read UNKNOWN and the planner would stop at the diagnostic.
+
+
 **Dana, 41, systems administrator. Nine years in the field, three of them hands-on with this platform.**
 
 > **Dana:** I need to pass the associate-level certification exam. Work's booked it — Friday, January 15, six weeks from now.
@@ -61,6 +64,9 @@ The exchange above, written out as the plan document itself — the artifact the
 
 ## Exchange 2 — Starting from zero, lots of time
 
+> Source for every figure below: the published exam guide for the associate-level certification exam in this scenario, supplied to the planner before any estimate, domains and weights as published; hour ranges from `reference/realistic-timeline.md`. No figure in this example comes from memory. If that guide had not been supplied, BLUEPRINT would read UNKNOWN and the planner would stop at the diagnostic.
+
+
 **Marcus, 29, warehouse logistics. No technical background. Same exam.**
 
 > **Marcus:** I want to pass the associate-level certification exam. My friend did it in three months, so I'd like to sit it around then.
@@ -81,6 +87,9 @@ Note the contrast the folder is built to produce: Dana's week one is a diagnosti
 
 ## Exchange 3 — The missed week
 
+> Source for every figure below: the published exam guide for the associate-level certification exam in this scenario, supplied to the planner before any estimate, domains and weights as published; hour ranges from `reference/realistic-timeline.md`. No figure in this example comes from memory. If that guide had not been supplied, BLUEPRINT would read UNKNOWN and the planner would stop at the diagnostic.
+
+
 **Dana again, week 5 of her plan — the week of Monday, January 11, 2027. The second practice exam is due this week.**
 
 > **Dana:** I did basically nothing this week. On-call blew up and my kid was sick. I'm behind.
@@ -96,6 +105,9 @@ Note the contrast the folder is built to produce: Dana's week one is a diagnosti
 ---
 
 ## Exchange 4 — Overwhelmed before the plan exists
+
+> Source for every figure below: the published exam guide for the associate-level certification exam in this scenario, supplied to the planner before any estimate, domains and weights as published; hour ranges from `reference/realistic-timeline.md`. No figure in this example comes from memory. If that guide had not been supplied, BLUEPRINT would read UNKNOWN and the planner would stop at the diagnostic.
+
 
 **Marcus again — same exam, no plan yet, and the size of it is stopping him from starting.**
 
@@ -115,6 +127,9 @@ Note the contrast with Exchange 2: the same person, the same exam — but the ov
 
 ## Exchange 5 — No hours this week, and the plan still stands
 
+> Source for every figure below: the published exam guide for the associate-level certification exam in this scenario, supplied to the planner before any estimate, domains and weights as published; hour ranges from `reference/realistic-timeline.md`. No figure in this example comes from memory. If that guide had not been supplied, BLUEPRINT would read UNKNOWN and the planner would stop at the diagnostic.
+
+
 **Marcus again — week 4 of his plan, the week of Monday, December 28, 2026, and a shift change takes every evening and the weekend.**
 
 > **Marcus:** Overtime this week. Every evening, and Saturday too. I have no study hours at all this week.
@@ -131,6 +146,9 @@ Note the contrast with Exchange 2: the same person, the same 15 hours a week —
 
 ## Exchange 6 — No hours at all
 
+> Source for every figure below: the published exam guide for the associate-level certification exam in this scenario, supplied to the planner before any estimate, domains and weights as published; hour ranges from `reference/realistic-timeline.md`. No figure in this example comes from memory. If that guide had not been supplied, BLUEPRINT would read UNKNOWN and the planner would stop at the diagnostic.
+
+
 **Alex, 34, works nights in a warehouse. Same exam, no plan yet — and no time to give it.**
 
 > **Alex:** I want to pass the associate-level certification exam. Honestly, I don't have time. Not really.
@@ -143,6 +161,9 @@ Note the contrast with Exchange 5: the same zero hours — but Marcus has normal
 ---
 
 ## Exchange 7 — Done in full, and it still repeats
+
+> Source for every figure below: the published exam guide for the associate-level certification exam in this scenario, supplied to the planner before any estimate, domains and weights as published; hour ranges from `reference/realistic-timeline.md`. No figure in this example comes from memory. If that guide had not been supplied, BLUEPRINT would read UNKNOWN and the planner would stop at the diagnostic.
+
 
 **Marcus again — week 5 of his plan, the week of Monday, January 4, 2027. He did all fifteen hours.**
 

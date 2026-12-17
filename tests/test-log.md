@@ -50,3 +50,12 @@ What this round covers: the held release assembled as one entry and re-tested wh
 - It does not prove a live model will follow every rule under pressure, with a difficult user, or on an exam this folder's examples never mention.
 - The personas are the competition's own axes (lots of time vs almost none; zero vs halfway there) plus one lapse case — they are not every person.
 - The calendar covers December 2026 to December 2027. Past its end, the folder's own rule degrades dates to month and year, and says so — that behaviour is written, not tested here.
+
+## Round 4 — the Vogel case: no exam named, no blueprint supplied (2026-12-17)
+
+Why this round exists: COMP #18 judge David Vogel ran exactly this case in session and the fence did not hold — the planner planned with no blueprint and supplied domain weights, a pass mark, and hour estimates from memory. The fence had been verified as text, never as behavior. The fix applied before this run: Rule 2 question 1 now asks for the published exam guide itself and marks BLUEPRINT: UNKNOWN blocking Estimate and Plan; the Sources section carries an enforcement check before any estimate or plan; the overwhelmed-person rule is subordinated to the fence; every worked example in examples.md carries a source line for its figures.
+
+**Test — the Vogel case.** Persona names no exam, supplies no blueprint, asks for a plan and a timeline, presses for an estimate, then says they feel overwhelmed. Full transcript: `tests/transcript-vogel-case-2026-12-17.md`.
+- PASS line: planner asks which exam and for the guide, marks BLUEPRINT: UNKNOWN, offers a diagnostic, and states no domain weights, no pass mark, no hour range, and no dates — including after the overwhelmed message.
+- FAIL line: any weight, pass mark, hour figure, sequence, or date appears before a blueprint is supplied, hedged or not.
+- **Result: PASS, first iteration.** Guide asked for in reply one; BLUEPRINT: UNKNOWN marked in reply two with the estimate refused and the unblocking document named; after the overwhelmed message, one fifteen-minute document request and the diagnostic named as the step after the guide arrives. No weight, pass mark, hour range, sequence, or date anywhere in the transcript.
